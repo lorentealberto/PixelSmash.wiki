@@ -4,4 +4,4 @@ La instalación de _PixelSmash_ es muy sencilla, sólo tienes que seguir los sig
 3. Descargar PixelSmash [PixelSmash](https://github.com/lorentealberto/PixelSmash)
 4. Crear una carpeta para nuestro proyecto.
 5. Copiar la carpeta descargada en el paso 3 en la carpeta creada en el paso 4
-6. ¡Comenzar nuestro proyecto!
+6. [Comenzar nuestro proyecto](https://github.com/lorentealberto/PixelSmash/wiki/Comenzar)
