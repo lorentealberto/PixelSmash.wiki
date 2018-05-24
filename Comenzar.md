@@ -33,6 +33,8 @@ En mi caso, el estado que creé se llama Juego
 Una vez hayamos metido los estados que tendrá nuestro juego dentro del núcleo, tendremos que comenzar su ejecución
 `nucleo.iniciar()`
 
+Para seguir con la creación de su proyecto deberá leerse la mayor parte de esta guía para entender cada uno de los componentes que forman parte del motor.
+
 ## Ejemplo Completo
 `from ps.nucleo import Nucleo`
 
